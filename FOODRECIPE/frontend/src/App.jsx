@@ -22,7 +22,7 @@ const getMyRecipes=async()=>{
   let allRecipes=await getAllRecipes()
   return allRecipes.filter(item=>item.createdBy===user._id)
 }
-
+//return 0
 const getFavRecipes=()=>{
   return JSON.parse(localStorage.getItem("fav"))
 }
