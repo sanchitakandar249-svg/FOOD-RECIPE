@@ -41,7 +41,7 @@ const getRecipe=async({params})=>{
 }
 
 
-
+//route configuration
 const router=createBrowserRouter([
   {path:"/",element:<MainNavigation/>,children:[
     {path:"/",element:<Home/>,loader:getAllRecipes},
